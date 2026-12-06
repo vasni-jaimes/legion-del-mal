@@ -2,7 +2,7 @@
 name: Template para bugs de software
 about: Ayudanos a mejorar
 title: 'Bug: '
-labels: bug
+labels: bug, Mejora de software
 assignees: vasni-jaimes
 type: Bug
 

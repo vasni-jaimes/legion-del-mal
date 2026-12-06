@@ -7,3 +7,10 @@ Spiderman es un super heroe que es un adolecente con traje de araña.
 
 - Doctor Octopus
 - Grean Goblin
+
+
+# Peliculas
+
+ - Regresa a casa
+ - Se va de casa
+ - Pierde a la banda
